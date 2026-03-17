@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {margin: 0;box-sizing: border-box;}
+        div#capa-superior {background-color:  black;padding: 20px;position: sticky;top: 0;}
+        div#capa-superior label  {color: white;}
+    </style>
+</head>
+<body>
+    <div id="capa-superior">
+        <label for="Idioma">Idioma</label>
+        <select name="" id="" onclick="cambioIdioma()">
+            <option value="es" selected>Español</option>
+            <option value="in">Ingles</option>
+            <option value="fr">Frances</option>
+            
+            <label for="espa">Español</label>
+            <input type="radio" name="idioma" id="espa" value="es"> 
+            <label for="ingl">Ingles </label>
+            <input type="radio" name="idioma" id="ingl" value="in">
+            <label for="fran">Frances</label>
+            <input type="radio" name="idioma" id="fran" value="fr">
+        </select>
+    </div>
+    <h1 id="titulo1">Bienvenido a consultoría de el instituto</h1>
+    <h2 id="titulo2">El lugar donde su empresa empieza a crecer</h2>
+    <p id="parrafo1">El consultoria tenemos soluciones para su empresa, en marketing, administración y control de procesos</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Est, sed dignissimos eius fugiat consequuntur eos autem nam perspiciatis minima, pariatur officiis vitae ipsa recusandae, possimus id culpa repudiandae amet beatae.</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ea quasi corporis beatae inventore totam facere. Vitae veniam dolores dolorem esse, praesentium consequatur reiciendis ducimus aut repudiandae, eos impedit tempora ad.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus veniam iusto porro, ut corrupti dolorem velit quisquam mollitia quam aliquam esse deleniti assumenda saepe numquam necessitatibus cum, sint consequuntur molestiae.</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Modi blanditiis eum in aliquam possimus veniam deserunt eaque, exercitationem voluptate ipsa dolorum iste quia totam, aliquid corporis dignissimos quisquam id dicta.</p>
+
+    <script>
+        let idioma=document.getElementById("idioma").value;
+        function cambioIdioma(){
+            let (idioma === "es")
+            document.getElementById("español").value;
+            
+            let (idioma === "in")
+            document.getElementById("ingles").value;
+
+            let (idioma === "fr")
+            document.getElementById("frances").value;
+        }
+    </script>
+</body>
+</html>
